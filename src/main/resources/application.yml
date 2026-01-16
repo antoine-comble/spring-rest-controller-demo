@@ -2,12 +2,12 @@ spring:
   application:
     name: demo
 
-management:
-  endpoints:
-    web:
-      base-path: /rest/actuator
-      exposure:
-        include: '*'
+#management:
+#  endpoints:
+#    web:
+#      base-path: /rest/actuator
+#      exposure:
+#        include: '*'
 
 springdoc:
   #version: '@springdoc.version@'
@@ -15,9 +15,9 @@ springdoc:
     display-request-duration: true
     groups-order: DESC
     operationsSorter: method
-    disable-swagger-default-url: true
+#    disable-swagger-default-url: true
     use-root-path: true
-  show-actuator: true
+#  show-actuator: true
   #group-configs:
   #  - group: stores
   #    paths-to-match: /store/**
